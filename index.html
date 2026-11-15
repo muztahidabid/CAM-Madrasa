@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="চান্দেরচর দারুল ইসলাম আলিম মাদ্রাসার অফিসিয়াল ওয়েবসাইট" />
+  <title>চান্দেরচর দারুল ইসলাম আলিম মাদ্রাসা</title>
+
+  <!-- বাংলা ও আরবি ফন্ট -->
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- এক্সটার্নাল সিএসএস ফাইল -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+  <!-- প্রধান হেডার -->
+  <header class="brand-area">
+    <div class="shell brand">
+      <div class="crest" aria-label="মাদ্রাসার প্রতীক">
+        <img src="assets/images/logo.jpeg" alt="চান্দেরচর দারুল ইসলাম আলিম মাদ্রাসা লোগো" width="82" height="82"
+          fetchpriority="high" />
+      </div>
+      <div class="brand-copy">
+        <h1>চান্দেরচর দারুল ইসলাম আলিম মাদ্রাসা</h1>
+        <p>CHANDERCHAR DARUL ISLAM ALIM MADRASAH | HOMNA, CUMILLA • EST. 1987</p>
+      </div>
+      <button class="menu-button" type="button" aria-label="মেনু খুলুন" aria-expanded="false" id="menuToggle">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- নেভিগেশন মেনু (মূল বাটন ও ড্রপডাউনসহ) -->
+  <nav aria-label="প্রধান মেনু">
+    <div class="shell nav-inner">
+      <ul id="mobile-menu" class="nav-list">
+        <li>
+          <a class="active" href="index.html">
+            <span class="nav-item-content">
+              <svg class="nav-icon gold" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+              </svg>
+              <span>হোম</span>
+            </span>
+          </a>
+        </li>
+
+        <li class="has-dropdown">
+          <a href="javascript:void(0)" class="dropdown-toggle">
+            <span class="nav-item-content">
+              <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+              </svg>
+              <span>পরিচিতি</span>
+            </span>
+            <span class="caret">▾</span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="history.html">মাদরাসা পরিচিতি</a></li>
+            <li><a href="messages.html">অধ্যক্ষের বাণী</a></li>
+            <li><a href="committee.html">পরিচালনা কমিটি</a></li>
+            <li><a href="teachers.html">শিক্ষক ও কর্মচারী</a></li>
+          </ul>
+        </li>
+
+        <li class="has-dropdown">
+          <a href="javascript:void(0)" class="dropdown-toggle">
+            <span class="nav-item-content">
+              <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+              <span>একাডেমিক</span>
+            </span>
+            <span class="caret">▾</span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="academic.html#levels">শিক্ষা স্তর</a></li>
+            <li><a href="academic.html#class-teachers">শ্রেণী শিক্ষক</a></li>
+            <li><a href="academic.html#class-routine">ক্লাস রুটিন</a></li>
+            <li><a href="academic.html#exam-routine">পরীক্ষার রুটিন</a></li>
+            <li><a href="academic.html#syllabus">সিলেবাস ও বইয়ের তালিকা</a></li>
+            <li><a href="academic.html#results">পরীক্ষার ফলাফল</a></li>
+            <li><a href="academic.html#notices">নোটিশ বোর্ড</a></li>
+            <li><a href="academic.html#holidays">ছুটির তালিকা</a></li>
+          </ul>
+        </li>
+
+        <li class="has-dropdown">
+          <a href="javascript:void(0)" class="dropdown-toggle">
+            <span class="nav-item-content">
+              <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              <span>ইভেন্ট</span>
+            </span>
+            <span class="caret">▾</span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="events.html#gallery">মিডিয়া ও গ্যালারি</a></li>
+            <li><a href="events.html#competitions">প্রতিযোগিতা ও প্রজেক্ট</a></li>
+            <li><a href="events.html#achievements">সাফল্য ও অর্জন</a></li>
+          </ul>
+        </li>
+
+        <li class="has-dropdown">
+          <a href="javascript:void(0)" class="dropdown-toggle">
+            <span class="nav-item-content">
+              <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>ভর্তি</span>
+            </span>
+            <span class="caret">▾</span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="admission.html#info">ভর্তি তথ্য ও নিয়মাবলী</a></li>
+            <li><a href="admission.html#fees">ফি ও খরচ</a></li>
+            <li><a href="admission.html#apply">অনলাইন ভর্তি আবেদন ফর্ম</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="contact.html">
+            <span class="nav-item-content">
+              <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+              </svg>
+              <span>যোগাযোগ</span>
+            </span>
+          </a>
+        </li>
+      </ul>
+
+      <!-- ডানপাশের হাইলাইট অ্যাকশন বাটন -->
+      <a class="action primary" href="admission.html#apply"
+        style="min-height: 30px; padding: 4px 12px; font-size: 0.82rem; border-radius: 5px; line-height: 1.2;">
+        ভর্তি আবেদন →
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero সেকশন (হুবহু রেফারেন্স ছবির মতো ফুল-উইডথ ডিজাইন) -->
+  <section id="home" class="hero" aria-label="মাদ্রাসার প্রধান বার্তা">
+    <div class="shell hero-inner">
+      <div class="hero-content">
+        <div class="hero-kicker">
+          <span class="kicker-line"></span>
+          <span>ইলম • তারবিয়াহ • আদর্শ জীবন</span>
+          <span class="kicker-line"></span>
+        </div>
+        <h2>
+          চান্দেরচর দারুল ইসলাম <span class="hero-mobile-break">আলিম মাদ্রাসায়</span><br class="desktop-only-br">
+          <span class="gold-highlight">আপনাকে স্বাগতম</span>
+        </h2>
+        <p class="hero-subtitle">কুরআন ও সুন্নাহর আলোকে আদর্শ মানুষ গড়ার প্রতিষ্ঠান আমাদের লক্ষ্য, নৈতিকতা ও সমাজসেবায় প্রতিশ্রুতি।</p>
+        <div class="hero-actions">
+          <a class="action primary hero-btn" href="#about">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+            </svg>
+            আমাদের সম্পর্কে জানুন &nbsp;→
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="shell">
+
+    <!-- ১. সংক্ষিপ্ত পরিচিতি ও অধ্যক্ষ মহোদয়ের বাণী (Split Layout) -->
+    <section id="about" class="split-intro-grid">
+      <!-- বামপাশের কার্ড (একনজরে মাদ্রাসা পরিচিতি) -->
+      <article class="card intro-card">
+        <div>
+          <div class="intro-tagline">
+            <span>আমাদের পরিচিতি • স্থাপিত ১৯৮৭</span>
+          </div>
+          <h2>দ্বীনি শিক্ষা ও আধুনিক জ্ঞানের সমন্বিত আলোকবর্তিকা</h2>
+          <p>
+            ১৯৮৭ সালে কুমিল্লা জেলার হোমনা উপজেলার চান্দেরচর গ্রামে প্রতিষ্ঠিত এই দ্বীনি বিদ্যাপীঠ ইবতেদায়ী থেকে আলিম
+            স্তর পর্যন্ত কুরআন-হাদিস ও আধুনিক সাধারণ শিক্ষার অপূর্ব সমন্বয় ঘটিয়ে আসছে। নৈতিকতা, শৃঙ্খলা ও মানসম্মত
+            পাঠদানের মাধ্যমে আদর্শ ও যোগ্য নাগরিক গড়ে তোলাই আমাদের মূল লক্ষ্য।
+          </p>
+          <p>
+            অভিজ্ঞ ও নিবেদিতপ্রাণ শিক্ষকমণ্ডলীর নিবিড় তত্ত্বাবধানে এখানে শিক্ষার্থীদের মেধা ও মননের পরিপূর্ণ বিকাশ ঘটানো
+            হয়। বাংলাদেশ মাদ্রাসা শিক্ষা বোর্ডের অধীনে ধারাবাহিক সাফল্যের পাশাপাশি ইসলামী আদব-কায়দা, নৈতিক মূল্যবোধ ও
+            আধুনিক দক্ষতায় সমৃদ্ধ এক আলোকিত প্রজন্ম বিনির্মাণে প্রতিষ্ঠানটি নিরলসভাবে কাজ করে যাচ্ছে।
+          </p>
+        </div>
+        <div>
+          <a class="action primary" href="history.html">
+            বিস্তারিত পরিচিতি ও ইতিহাস &nbsp;→
+          </a>
+        </div>
+      </article>
+
+      <!-- ডানপাশের কার্ড (অধ্যক্ষ মহোদয়ের বাণী) -->
+      <aside class="card principal-split-card" id="messages">
+        <span class="quote-watermark" aria-hidden="true">”</span>
+
+        <div>
+          <div class="principal-split-header">
+            <img src="assets/images/principal.jpg" alt="অধ্যক্ষ মোহাম্মাদ নজরুল ইসলাম" class="principal-split-avatar"
+              width="86" height="92" loading="lazy" decoding="async" />
+            <div class="principal-split-meta">
+              <h3 class="principal-split-name">মোহাম্মাদ নজরুল ইসলাম</h3>
+              <div class="principal-split-role-wrap">
+                <span class="principal-role-badge">অধ্যক্ষ</span>
+                <span class="principal-institute">চান্দেরচর দারুল ইসলাম আলিম মাদ্রাসা</span>
+              </div>
+            </div>
+          </div>
+
+          <blockquote class="principal-split-quote">
+            “জ্ঞান যেন চরিত্র ও মানবতার সঙ্গে যুক্ত হয়ে শিক্ষার্থীদের জীবন আলোকিত করে।”
+          </blockquote>
+
+          <p class="principal-split-body">
+            যুগোপযোগী দ্বীনি ও আধুনিক শিক্ষার সমন্বয়ে শিক্ষার্থীদের নৈতিক, দক্ষ ও আদর্শ দেশপ্রেমিক নাগরিক হিসেবে গড়ে
+            তুলতে আমরা নিরলসভাবে কাজ করে যাচ্ছি। আল্লাহ আমাদের এই প্রচেষ্টাকে কবুল করুন।
+          </p>
+        </div>
+
+        <div>
+          <a class="action-gold-outline" href="messages.html">
+            সম্পূর্ণ বাণী পড়ুন &nbsp;→
+          </a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ২. সাম্প্রতিক নোটিশ বোর্ড (Live Notice Board) -->
+    <section id="notices" class="notice-section">
+      <div class="card notice">
+        <div class="notice-head">
+          <div class="notice-head-title">
+            <svg class="notice-bell-icon" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"
+              aria-hidden="true">
+              <path
+                d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z" />
+            </svg>
+            <h2>নোটিশ বোর্ড (Live Notice)</h2>
+            <span class="live-pill">
+              <span class="live-pulse"></span>
+              LIVE
+            </span>
+          </div>
+          <a href="events.html#notices" class="notice-all-link">সব নোটিশ →</a>
+        </div>
+        <ul class="notice-list">
+          <li>
+            <div class="date-box"><b>০৯</b><small>অক্টো</small></div>
+            <div class="notice-title">
+              <a href="events.html#notices">
+                ২০২৬ শিক্ষাবর্ষে ইবতেদায়ী, দাখিল ও আলিম শ্রেণিতে ভর্তি ফরম বিতরণ ও ভর্তি বিজ্ঞপ্তি
+                <span class="badge-new">নতুন</span>
+              </a>
+            </div>
+            <a href="events.html#notices" class="pdf-btn" title="PDF ডাউনলোড করুন">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="pdf-icon" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+              </svg>
+              <span>PDF</span>
+            </a>
+          </li>
+          <li>
+            <div class="date-box"><b>০৭</b><small>অক্টো</small></div>
+            <div class="notice-title">
+              <a href="events.html#notices">আলিম ১ম ও ২য় বর্ষের নির্বাচনী পরীক্ষার সময়সূচি ও আসন বিন্যাস প্রকাশ</a>
+            </div>
+            <a href="events.html#notices" class="pdf-btn" title="PDF ডাউনলোড করুন">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="pdf-icon" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+              </svg>
+              <span>PDF</span>
+            </a>
+          </li>
+          <li>
+            <div class="date-box"><b>০৪</b><small>অক্টো</small></div>
+            <div class="notice-title">
+              <a href="events.html#notices">বাংলাদেশ মাদ্রাসা শিক্ষা বোর্ডের দাখিল ও আলিম পরীক্ষার ফরম পূরণ সংক্রান্ত
+                নির্দেশনা</a>
+            </div>
+            <a href="events.html#notices" class="pdf-btn" title="PDF ডাউনলোড করুন">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="pdf-icon" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+              </svg>
+              <span>PDF</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ৩. কেন আমাদের মাদ্রাসা অনন্য (৪টি সংক্ষিপ্ত বৈশিষ্ট্য গ্রিড) -->
+    <section class="why-us-section">
+      <h2 class="section-heading"><span>আমাদের বিশেষত্ব</span>কেন আমাদের মাদ্রাসা অনন্য</h2>
+      <div class="why-us-grid">
+        <div class="why-us-card">
+          <div class="why-us-badge">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+            </svg>
+          </div>
+          <h3>দ্বীনি ও আধুনিক সমন্বয়</h3>
+          <p>কুরআন-হাদিস ও বিজ্ঞান-প্রযুক্তির যুগোপযোগী পাঠ্যক্রম</p>
+        </div>
+
+        <div class="why-us-card">
+          <div class="why-us-badge">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <h3>অভিজ্ঞ শিক্ষকমণ্ডলী</h3>
+          <p>দক্ষ ও যত্নশীল শিক্ষকদের নিবিড় তত্ত্বাবধান</p>
+        </div>
+
+        <div class="why-us-card">
+          <div class="why-us-badge">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6" />
+              <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+            </svg>
+          </div>
+          <h3>বোর্ড পরীক্ষায় সাফল্য</h3>
+          <p>দাখিল ও আলিম পরীক্ষায় ধারাবাহিক কৃতিত্বপূর্ণ ফলাফল</p>
+        </div>
+
+        <div class="why-us-card">
+          <div class="why-us-badge">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h3>শৃঙ্খলা ও তারবিয়াহ</h3>
+          <p>ইসলামী আদব-কায়দা ও নৈতিক চরিত্র গঠনের নিরাপদ পরিবেশ</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ৩. একাডেমিক প্রোগ্রাম (কার্ড ভিত্তিক - আলিম পর্যন্ত) -->
+    <section id="academic" class="programme-wrap">
+      <h2 class="section-heading"><span>একাডেমিক প্রোগ্রাম</span>ইবতেদায়ী থেকে আলিম—সমন্বিত শিক্ষা ব্যবস্থা</h2>
+      <div class="programme-grid">
+        <article class="card programme"
+          onclick="alert('ইবতেদায়ী শাখা (১ম – ৫ম শ্রেণি): কুরআন মাজিদ ও তাজবিদ, আকাইদ ও ফিকহ, আরবি, বাংলা, ইংরেজি, গণিত ও প্রাথমিক বিজ্ঞান।')"
+          style="cursor: pointer;">
+          <div class="programme-icon">📖</div>
+          <h3>ইবতেদায়ী শাখা (১ম – ৫ম)</h3>
+          <p>মৌলিক দ্বীনি শিক্ষা, বিশুদ্ধ কুরআন তিলাওয়াত, আদব-আখলাক ও প্রাথমিক সাধারণ পাঠ্যক্রম।</p>
+          <a class="mini-link" href="academic.html#syllabus" onclick="event.stopPropagation();">বিস্তারিত সিলেবাস দেখুন
+            →</a>
+        </article>
+
+        <article class="card programme"
+          onclick="alert('দাখিল শাখা (৬ষ্ঠ – ১০ম শ্রেণি): কুরআন, হাদিস, আরবি সাহিত্য, ফিকহ এবং সাধারণ ও বিজ্ঞান বিভাগ (পদার্থ, রসায়ন, জীববিজ্ঞান, আইসিটি ও গণিত)।')"
+          style="cursor: pointer;">
+          <div class="programme-icon">📘</div>
+          <h3>দাখিল শাখা (৬ষ্ঠ – ১০ম)</h3>
+          <p>সাধারণ ও বিজ্ঞান বিভাগ, কম্পিউটার শিক্ষা (আইসিটি), আরবি ভাষা ও বোর্ড পরীক্ষার নিবিড় প্রস্তুতি।</p>
+          <a class="mini-link" href="academic.html#syllabus" onclick="event.stopPropagation();">বিস্তারিত সিলেবাস দেখুন
+            →</a>
+        </article>
+
+        <article class="card programme"
+          onclick="alert('আলিম শাখা (একাদশ – দ্বাদশ শ্রেণি): কুরআন, হাদিস, উসুলুল ফিকহ, বালাগাত-মানতিক এবং মানবিক ও ইসলামিক স্টাডিজ বিষয়াবলি।')"
+          style="cursor: pointer;">
+          <div class="programme-icon">🎓</div>
+          <h3>আলিম শাখা (একাদশ – দ্বাদশ)</h3>
+          <p>উচ্চ মাধ্যমিক সাধারণ ও মানবিক/ইসলামিক স্টাডিজ এবং উচ্চশিক্ষার জন্য যোগ্য করে গড়ে তোলা।</p>
+          <a class="mini-link" href="academic.html#syllabus" onclick="event.stopPropagation();">বিস্তারিত সিলেবাস দেখুন
+            →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ৪. এক নজরে পরিসংখ্যান (At a Glance Counter Bar) -->
+    <section class="counter-strip" aria-label="এক নজরে মাদ্রাসার পরিসংখ্যান">
+      <div class="counter-item">
+        <strong>১৯৮৭</strong>
+        <span>প্রতিষ্ঠা সাল</span>
+      </div>
+      <div class="counter-item">
+        <strong>২৪ জন</strong>
+        <span>শিক্ষক ও স্টাফ</span>
+      </div>
+      <div class="counter-item">
+        <strong>আলিম পর্যন্ত</strong>
+        <span>পাঠদানের স্তর</span>
+      </div>
+      <div class="counter-item">
+        <strong>১০০%</strong>
+        <span>পাসের হার / সেরা ফলাফল</span>
+      </div>
+    </section>
+
+    <!-- ৫. ভর্তি ও শিক্ষক কর্নার (Quick CTA + Faculty Highlight) -->
+    <section id="admission" class="admission-faculty-grid">
+      <!-- ভর্তি ইনফো বক্স -->
+      <div class="admission">
+        <div>
+          <span class="hero-tag" style="margin-bottom: 8px;">ভর্তি চলছে • শিক্ষাবর্ষ ২০২৬</span>
+          <h2>নতুন শিক্ষাবর্ষে ভর্তি তথ্য ও আবেদন</h2>
+          <p>ইবতেদায়ী (১ম–৫ম), দাখিল (৬ষ্ঠ–৯ম) এবং আলিম ১ম বর্ষে সীমিত আসনে ছাত্র-ছাত্রী ভর্তি চলছে।</p>
+          <ul class="admission-meta">
+            <li><strong>আসন সংখ্যা:</strong> প্রতিটি শাখায় নির্ধারিত আসন (আগে আসলে আগে পাবেন ভিত্তিতে)</li>
+            <li><strong>আবেদন যোগ্যতা:</strong> পূর্ববর্তী শ্রেণি/বোর্ড পরীক্ষায় উত্তীর্ণ, জন্ম নিবন্ধন সনদ ও পাসপোর্ট
+              সাইজ ছবি</li>
+          </ul>
+        </div>
+        <div class="admission-cta">
+          <a class="action primary" href="admission.html#apply">📥 অনলাইন ভর্তি আবেদন</a>
+          <a class="mini-link" href="contact.html" style="text-align: center; display: block; margin-top: 8px;">সরাসরি
+            যোগাযোগ →</a>
+        </div>
+      </div>
+
+      <!-- শিক্ষক কর্নার হাইলাইট -->
+      <aside id="teachers" class="card teacher-corner">
+        <h2 class="section-heading" style="margin-bottom: 10px;"><span>শিক্ষক কর্নার</span>অভিজ্ঞ ও নিবেদিতপ্রাণ
+          শিক্ষকমণ্ডলী</h2>
+        <p style="margin: 0 0 14px; color: var(--muted); font-size: 0.88rem;">
+          আমাদের রয়েছে ২৪ জন দক্ষ, অভিজ্ঞ ও আন্তরিক শিক্ষক ও স্টাফ, যাঁদের নিবিড় তত্ত্বাবধানে প্রতিটি শিক্ষার্থীর পাঠদান
+          ও নৈতিক মানোন্নয়ন নিশ্চিত করা হয়।
+        </p>
+        <div class="teacher-stats">
+          <div><b>আরবি ও দ্বীনি শাখা</b><span>অভিজ্ঞ আলেম ও মুদাররিসবৃন্দ</span></div>
+          <div><b>সাধারণ ও বিজ্ঞান শাখা</b><span>বিষয়ভিত্তিক দক্ষ শিক্ষকমণ্ডলী</span></div>
+        </div>
+        <a class="action ghost-dark" href="teachers.html" style="width: 100%; margin-top: 14px;">শিক্ষক ও কর্মচারী
+          তালিকা দেখুন →</a>
+      </aside>
+    </section>
+
+    <!-- ৬. গুরুত্বপূর্ণ লিংক ও একাডেমিক ডাউনলোড (ফুটারের ঠিক আগে) -->
+    <section class="card quick-links-bottom" id="downloads">
+      <div class="quick-links-head">
+        <h2 class="section-heading" style="margin-bottom: 4px;">
+          <span>প্রয়োজনীয় রিসোর্স</span>📥 &nbsp;একাডেমিক ডাউনলোড ও গুরুত্বপূর্ণ লিংক
+        </h2>
+        <p style="margin: 0 0 14px; color: var(--muted); font-size: 0.88rem;">
+          শিক্ষার্থীদের প্রয়োজনীয় রুটিন, সিলেবাস ও বার্ষিক ক্যালেন্ডার নিচে দেওয়া হলো:
+        </p>
+      </div>
+
+      <div class="download-cards-horizontal">
+        <a href="academic.html#levels" class="dl-card" id="routine">
+          <span class="dl-icon">📅</span>
+          <div class="dl-info">
+            <strong>শিক্ষা স্তর</strong>
+            <small>ইবতেদায়ী, দাখিল ও আলিম শাখার নিয়মিত শিক্ষা স্তর</small>
+          </div>
+          <span class="dl-arrow">⬇</span>
+        </a>
+
+        <a href="academic.html#exam-routine" class="dl-card">
+          <span class="dl-icon">📝</span>
+          <div class="dl-info">
+            <strong>পরীক্ষার সময়সূচি</strong>
+            <small>অভ্যন্তরীণ ও বোর্ড পরীক্ষার রুটিন এবং নির্দেশিকা</small>
+          </div>
+          <span class="dl-arrow">⬇</span>
+        </a>
+
+        <a href="academic.html#holidays" class="dl-card" id="calendar">
+          <span class="dl-icon">📜</span>
+          <div class="dl-info">
+            <strong>সিলেবাস ও ছুটির তালিকা</strong>
+            <small>জাতীয় ও ইসলামি দিবসসহ বার্ষিক ছুটির ক্যালেন্ডার</small>
+          </div>
+          <span class="dl-arrow">⬇</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ফুটার -->
+  <footer id="contact">
+    <div class="shell footer-grid">
+      <div>
+        <h3>চান্দেরচর দারুল ইসলাম আলিম মাদ্রাসা</h3>
+        <p>দ্বীনি ইলম ও নৈতিক মূল্যবোধের সমন্বয়ে আলোকিত ভবিষ্যৎ গড়ায় ১৯৮৭ সাল থেকে নিবেদিত।</p>
+        <p style="margin-top: 8px;"><strong>EIIN:</strong> ১০৫৭৮২ | <strong>কোড:</strong> ১৬৭৮৯</p>
+      </div>
+      <div>
+        <h3>ঠিকানা ও অবস্থান</h3>
+        <p>গ্রাম: চান্দেরচর<br>উপজেলা: হোমনা, জেলা: কুমিল্লা<br>বাংলাদেশ</p>
+      </div>
+      <div>
+        <h3>যোগাযোগ ও হটলাইন</h3>
+        <p>মোবাইল: ০১৮XX-XXXXXX<br>ইমেইল: cdimadrasah@gmail.com</p>
+      </div>
+    </div>
+    <div class="shell copyright">© ২০২৬ চান্দেরচর দারুল ইসলাম আলিম মাদ্রাসা, হোমনা, কুমিল্লা। সর্বস্বত্ব সংরক্ষিত।</div>
+  </footer>
+
+  <!-- এক্সটার্নাল জাভাস্ক্রিপ্ট ফাইল -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

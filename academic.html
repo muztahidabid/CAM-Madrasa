@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="একাডেমিক তথ্য, রুটিন ও সিলেবাস - চান্দেরচর দারুল ইসলাম আলিম মাদ্রাসা" />
+  <title>একাডেমিক - চান্দেরচর দারুল ইসলাম আলিম মাদ্রাসা</title>
+  
+  <!-- ফন্ট ও স্টাইলশিট -->
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- পেজভিত্তিক সিএসএস ফাইল -->
+  <link rel="stylesheet" href="assets/css/pages.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="brand-area">
+    <div class="shell brand">
+      <div class="crest" aria-label="মাদ্রাসার প্রতীক">
+        <img src="assets/images/logo.jpeg" alt="চান্দেরচর দারুল ইসলাম আলিম মাদ্রাসা লোগো" width="82" height="82" fetchpriority="high" />
+      </div>
+      <div class="brand-copy">
+        <h1>চান্দেরচর দারুল ইসলাম আলিম মাদ্রাসা</h1>
+        <p>CHANDERCHAR DARUL ISLAM ALIM MADRASAH | HOMNA, CUMILLA • EST. 1987</p>
+      </div>
+      <button class="menu-button" type="button" aria-label="মেনু খুলুন" aria-expanded="false" id="menuToggle">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav aria-label="প্রধান মেনু">
+    <div class="shell nav-inner">
+      <ul id="mobile-menu" class="nav-list">
+        <li>
+          <a href="index.html">
+            <span class="nav-item-content">
+              <svg class="nav-icon gold" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+              <span>হোম</span>
+            </span>
+          </a>
+        </li>
+        
+        <li class="has-dropdown">
+          <a href="javascript:void(0)" class="dropdown-toggle">
+            <span class="nav-item-content">
+              <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+              <span>পরিচিতি</span>
+            </span>
+            <span class="caret">▾</span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="history.html">মাদরাসা পরিচিতি</a></li>
+            <li><a href="messages.html">অধ্যক্ষের বাণী</a></li>
+            <li><a href="committee.html">পরিচালনা কমিটি</a></li>
+            <li><a href="teachers.html">শিক্ষক ও কর্মচারী</a></li>
+          </ul>
+        </li>
+
+        <li class="has-dropdown">
+          <a href="javascript:void(0)" class="dropdown-toggle active">
+            <span class="nav-item-content">
+              <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span>একাডেমিক</span>
+            </span>
+            <span class="caret">▾</span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="javascript:void(0)" onclick="switchTab('levels')">শিক্ষা স্তর</a></li>
+            <li><a href="javascript:void(0)" onclick="switchTab('class-teachers')">শ্রেণী শিক্ষক</a></li>
+            <li><a href="javascript:void(0)" onclick="switchTab('class-routine')">ক্লাস রুটিন</a></li>
+            <li><a href="javascript:void(0)" onclick="switchTab('exam-routine')">পরীক্ষার রুটিন</a></li>
+            <li><a href="javascript:void(0)" onclick="switchTab('syllabus')">সিলেবাস ও বইয়ের তালিকা</a></li>
+            <li><a href="javascript:void(0)" onclick="switchTab('results')">পরীক্ষার ফলাফল</a></li>
+            <li><a href="javascript:void(0)" onclick="switchTab('notices')">নোটিশ বোর্ড</a></li>
+            <li><a href="javascript:void(0)" onclick="switchTab('holidays')">ছুটির তালিকা</a></li>
+          </ul>
+        </li>
+
+        <li class="has-dropdown">
+          <a href="javascript:void(0)" class="dropdown-toggle">
+            <span class="nav-item-content">
+              <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span>ইভেন্ট</span>
+            </span>
+            <span class="caret">▾</span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="events.html#gallery">মিডিয়া ও গ্যালারি</a></li>
+            <li><a href="events.html#competitions">প্রতিযোগিতা ও প্রজেক্ট</a></li>
+            <li><a href="events.html#achievements">সাফল্য ও অর্জন</a></li>
+          </ul>
+        </li>
+
+        <li class="has-dropdown">
+          <a href="javascript:void(0)" class="dropdown-toggle">
+            <span class="nav-item-content">
+              <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+              <span>ভর্তি</span>
+            </span>
+            <span class="caret">▾</span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="admission.html#info">ভর্তি তথ্য ও নিয়মাবলী</a></li>
+            <li><a href="admission.html#fees">ফি ও খরচ</a></li>
+            <li><a href="admission.html#apply">অনলাইন ভর্তি আবেদন ফর্ম</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="contact.html">
+            <span class="nav-item-content">
+              <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <span>যোগাযোগ</span>
+            </span>
+          </a>
+        </li>
+      </ul>
+
+      <a class="action primary" href="admission.html#apply" style="min-height: 30px; padding: 4px 12px; font-size: 0.82rem; border-radius: 5px; line-height: 1.2;">
+        ভর্তি আবেদন →
+      </a>
+    </div>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main class="shell" style="padding: 24px 0 60px;">
+    
+    <!-- পেজের শীর্ষ পরিচিতি ও বার্তা (ক্লিন ও আধুনিক হেডার) -->
+    <div class="events-top-section">
+      <div class="events-top-left">
+        <div class="events-kicker">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          <span>পাঠদান ও একাডেমিক কার্যক্রম • ২০২৬</span>
+        </div>
+        <h1 class="events-main-heading" id="page-dynamic-title">শিক্ষা স্তর ও জামায়াতসমূহ</h1>
+        <p class="events-main-sub">কুরআন-সুন্নাহ ও জাতীয় শিক্ষাক্রমের সমন্বয়ে শ্রেণিভিত্তিক যুগোপযোগী পাঠদান ব্যবস্থা</p>
+      </div>
+
+      <!-- ডানপাশের সুন্দর ইসলামিক/অনুপ্রেরণামূলক উক্তি -->
+      <div class="events-top-quote">
+        <p class="quote-text-clean">
+          <span class="quote-mark-clean">“</span>জ্ঞান অর্জন প্রত্যেক মুসলিম নর-নারীর ওপর ফরজ<span class="quote-mark-clean quote-mark-close">”</span>
+        </p>
+        <div class="quote-underline"></div>
+      </div>
+    </div>
+
+    <!-- অলঙ্করণযুক্ত নান্দনিক ডিভাইডার লাইন -->
+    <div class="ornamental-divider">
+      <span class="ornamental-diamond">◈ ❖ ◈</span>
+    </div>
+
+    <!-- TAB ১: শিক্ষা স্তর (Active by Default) -->
+    <div id="tab-levels" class="tab-content active">
+      <div class="acad-section-card">
+        <h3 class="sec-title">📖 আমাদের শিক্ষা স্তর ও জামায়াতসমূহ</h3>
+        
+        <p class="star-intro">
+          অত্র মাদ্রাসায় শিক্ষার নিম্নস্তর ইবতেদায়ী থেকে (ধারাবাহিকভাবে) উচ্চতর স্তর আলিম জামাত পর্যন্ত শিক্ষা প্রদান চালু রয়েছে।
+        </p>
+
+        <!-- ইবতেদায়ী স্তর -->
+        <div class="level-block">
+          <div class="level-block-title">
+            <span>১. ইবতেদায়ী (প্রাথমিক) স্তর</span>
+            <span class="level-badge-tag">৬ টি ক্লাস</span>
+          </div>
+          <ul class="class-list-grid">
+            <li>০১. সফফুল আতিফাল (শিশু শ্রেণি)</li>
+            <li>০২. আসসফফুল আউয়াল (প্রথম শ্রেণি)</li>
+            <li>০৩. আসসফফুস সানি (দ্বিতীয় শ্রেণি)</li>
+            <li>০৪. আসসফফুস ছালিস (তৃতীয় শ্রেণি)</li>
+            <li>০৫. আসসফফুর রাবে (চতুর্থ শ্রেণি)</li>
+            <li>০৬. আসসফফুল খামেস (পঞ্চম শ্রেণি)</li>
+          </ul>
+        </div>
+
+        <!-- দাখিল স্তর -->
+        <div class="level-block">
+          <div class="level-block-title">
+            <span>২. দাখিল (মাধ্যমিক) স্তর</span>
+            <span class="level-badge-tag">৭ টি ক্লাস/শাখা</span>
+          </div>
+          <ul class="class-list-grid">
+            <li>০৭. আসসফফুস সাদেস (ষষ্ঠ শ্রেণি)</li>
+            <li>০৮. আসসফফুস সাবে (সপ্তম শ্রেণি)</li>
+            <li>০৯. আসসফফুস সামেন (অষ্টম শ্রেণি)</li>
+            <li>১০. আসসফফুত তাস এ (নবম শ্রেণি) সাধারণ</li>
+            <li>১১. আসসফফুত তাস এ (নবম শ্রেণি) বিজ্ঞান</li>
+            <li>১২. আসসফফুল আশের (দশম শ্রেণি) সাধারণ</li>
+            <li>১৩. আসসফফুল আশের (দশম শ্রেণি) বিজ্ঞান</li>
+          </ul>
+        </div>
+
+        <!-- আলিম স্তর -->
+        <div class="level-block">
+          <div class="level-block-title">
+            <span>৩. আলিম (উচ্চ মাধ্যমিক) স্তর</span>
+            <span class="level-badge-tag">৪ টি ক্লাস/শাখা</span>
+          </div>
+          <ul class="class-list-grid">
+            <li>১৪. আসসানাতুল উলা মিনাল আলিম (আলিম ১ম বর্ষ) সাধারণ</li>
+            <li>১৫. আসসানাতুল উলা মিনাল আলিম (আলিম ১ম বর্ষ) বিজ্ঞান</li>
+            <li>১৬. আসসানাতুস সানিয়া মিনাল আলিম (আলিম ২য় বর্ষ) সাধারণ</li>
+            <li>১৭. আসসানাতুস সানিয়া মিনাল আলিম (আলিম ২য় বর্ষ) বিজ্ঞান</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TAB ২: শ্রেণী শিক্ষক (Placeholder for Future Data) -->
+    <div id="tab-class-teachers" class="tab-content">
+      <div class="acad-section-card">
+        <h3 class="sec-title">👨‍🏫 শ্রেণী শিক্ষক তালিকা</h3>
+        <div class="empty-state">
+          <span class="empty-state-icon">📋</span>
+          <h4>তথ্য শীঘ্রই হালনাগাদ করা হবে</h4>
+          <p>২০২৬ শিক্ষাবর্ষের শ্রেণী শিক্ষকদের পূর্ণাঙ্গ তালিকা শীঘ্রই প্রকাশ করা হবে।</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB ৩: ক্লাস রুটিন (Placeholder for Future Data) -->
+    <div id="tab-class-routine" class="tab-content">
+      <div class="acad-section-card">
+        <h3 class="sec-title">📅 ক্লাস রুটিন</h3>
+        <div class="empty-state">
+          <span class="empty-state-icon">🗓️</span>
+          <h4>ক্লাস রুটিন শীঘ্রই আপলোড করা হবে</h4>
+          <p>নতুন শিক্ষাবর্ষের রুটিন প্রস্তুতকরণের কাজ চলছে। খুব শীঘ্রই পিডিএফ ফাইল যুক্ত করা হবে।</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB ৪: পরীক্ষার রুটিন (Placeholder for Future Data) -->
+    <div id="tab-exam-routine" class="tab-content">
+      <div class="acad-section-card">
+        <h3 class="sec-title">📝 পরীক্ষার সময়সূচী ও রুটিন</h3>
+        <div class="empty-state">
+          <span class="empty-state-icon">📑</span>
+          <h4>কোনো পরীক্ষার রুটিন পেন্ডিং নেই</h4>
+          <p>পরীক্ষার সূচী প্রকাশিত হওয়া মাত্রই এখানে পিডিএফ ও ছবি দেখতে পাবেন।</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB ৫: সিলেবাস ও বইয়ের তালিকা (Placeholder for Future Data) -->
+    <div id="tab-syllabus" class="tab-content">
+      <div class="acad-section-card">
+        <h3 class="sec-title">📚 সিলেবাস ও পাঠ্যবইয়ের তালিকা</h3>
+        <div class="empty-state">
+          <span class="empty-state-icon">📖</span>
+          <h4>সিলেবাস সংযোজনের কাজ চলছে</h4>
+          <p>মাদ্রাসা বোর্ডের সর্বশেষ শিক্ষাক্রম অনুযায়ী বিষয়ভিত্তিক সিলেবাস এখানে যুক্ত করা হবে।</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB ৬: পরীক্ষার ফলাফল -->
+    <div id="tab-results" class="tab-content">
+      <div class="acad-section-card">
+        <h3 class="sec-title">📊 পরীক্ষার ফলাফল</h3>
+        <div class="empty-state">
+          <span class="empty-state-icon">🎓</span>
+          <h4>পরীক্ষার ফলাফল শীঘ্রই প্রকাশ করা হবে</h4>
+          <p>মাদ্রাসার অভ্যন্তরীণ ও পাবলিক পরীক্ষার ফলাফল প্রকাশিত হওয়া মাত্রই এখানে যুক্ত করা হবে।</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB ৭: নোটিশ বোর্ড -->
+    <div id="tab-notices" class="tab-content">
+      <div class="acad-section-card">
+        <h3 class="sec-title">📌 নোটিশ বোর্ড</h3>
+        <div class="empty-state">
+          <span class="empty-state-icon">📢</span>
+          <h4>বর্তমানে নতুন কোনো নোটিশ নেই</h4>
+          <p>মাদ্রাসার যেকোনো জরুরি বিজ্ঞপ্তি ও একাডেমিক নোটিশ এখানে নিয়মিত হালনাগাদ করা হবে।</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB ৮: ছুটির তালিকা (Official Govt Holiday PDF Data) -->
+    <div id="tab-holidays" class="tab-content">
+      <div class="acad-section-card">
+        <h3 class="sec-title">🏖️ ২০২৬ সালের ছুটির তালিকা ও শিক্ষাপঞ্জি</h3>
+        <p style="color: #55726e; font-size: 0.92rem; margin: 0 0 16px;">
+          শিক্ষা মন্ত্রণালয়ের কারিগরি ও মাদ্রাসা শিক্ষা বিভাগ কর্তৃক অনুমোদিত ২০২৬ সালের (১৪৩২-১৪৩৩ বঙ্গাব্দ) ছুটির তালিকা।
+        </p>
+
+        <div class="table-responsive">
+          <table class="holiday-table">
+            <thead>
+              <tr>
+                <th>ক্র.</th>
+                <th>ছুটির উপলক্ষ</th>
+                <th>তারিখ ও বার</th>
+                <th>দিন</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>১</td>
+                <td>শব-ই-মিরাজ</td>
+                <td>১৭ জানুয়ারি, ২০২৬ (শনিবার)</td>
+                <td>০১ দিন</td>
+              </tr>
+              <tr>
+                <td>২</td>
+                <td>শব-ই-বরাত</td>
+                <td>০৪ ফেব্রুয়ারি - ০৫ ফেব্রুয়ারি, ২০২৬ (বুধ ও বৃহস্পতিবার)</td>
+                <td>০২ দিন</td>
+              </tr>
+              <tr>
+                <td>৩</td>
+                <td>পবিত্র রমজান, শহিদ দিবস (২১ ফেব্রে), শব-ই-কদর, জুমাতুল-বিদা, ঈদ-উল-ফিতর ও স্বাধীনতা দিবস (২৬ মার্চ)</td>
+                <td>১৫ ফেব্রুয়ারি ২০২৬ (রবিবার) - ২৬ মার্চ, ২০২৬ (বৃহস্পতিবার)</td>
+                <td>৩০ দিন</td>
+              </tr>
+              <tr>
+                <td>৪</td>
+                <td>বাংলা নববর্ষ</td>
+                <td>১৪ এপ্রিল, ২০২৬ (মঙ্গলবার)</td>
+                <td>০১ দিন</td>
+              </tr>
+              <tr>
+                <td>৫</td>
+                <td>মে দিবস ও বুদ্ধ পূর্ণিমা</td>
+                <td>০১ মে, ২০২৬ (শুক্রবার)</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>৬</td>
+                <td>পবিত্র ঈদ-উল-আজহা ও গ্রীষ্মকালীন অবকাশ</td>
+                <td>২৪ মে, ২০২৬ (রবিবার) - ১১ জুন, ২০২৬ (বৃহস্পতিবার)</td>
+                <td>১৫ দিন</td>
+              </tr>
+              <tr>
+                <td>৭</td>
+                <td>হিজরি নববর্ষ</td>
+                <td>১৬ জুন, ২০২৬ (মঙ্গলবার)</td>
+                <td>০১ দিন</td>
+              </tr>
+              <tr>
+                <td>৮</td>
+                <td>পবিত্র আশুরা</td>
+                <td>২৬ জুন, ২০২৬ (শুক্রবার)</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>৯</td>
+                <td>জুলাই গণঅভ্যুত্থান দিবস</td>
+                <td>০৫ আগস্ট, ২০২৬ (বুধবার)</td>
+                <td>০১ দিন</td>
+              </tr>
+              <tr>
+                <td>১০</td>
+                <td>আখেরি চাহার সোম্বা</td>
+                <td>১২ আগস্ট, ২০২৬ (বুধবার)</td>
+                <td>০১ দিন</td>
+              </tr>
+              <tr>
+                <td>১১</td>
+                <td>পবিত্র ঈদ-ই-মিলাদুন্নবী (সা.)</td>
+                <td>২৬ আগস্ট - ২৭ আগস্ট, ২০২৬ (বুধ ও বৃহস্পতিবার)</td>
+                <td>০২ দিন</td>
+              </tr>
+              <tr>
+                <td>১২</td>
+                <td>জন্মাষ্টমী</td>
+                <td>০৪ সেপ্টেম্বর, ২০২৬ (শুক্রবার)</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>১৩</td>
+                <td>ফাতেহা-ই-ইয়াজদাহম</td>
+                <td>২৪ সেপ্টেম্বর, ২০২৬ (বৃহস্পতিবার)</td>
+                <td>০১ দিন</td>
+              </tr>
+              <tr>
+                <td>১৪</td>
+                <td>দুর্গাপূজা</td>
+                <td>২০ অক্টোবর - ২২ অক্টোবর, ২০২৬ (মঙ্গলবার থেকে বৃহস্পতিবার)</td>
+                <td>০৩ দিন</td>
+              </tr>
+              <tr>
+                <td>১৫</td>
+                <td>মহান বিজয় দিবস, বিশ্ব আরবি ভাষা দিবস, যীশু খ্রিস্টের জন্মদিন ও শীতকালীন অবকাশ</td>
+                <td>১৩ ডিসেম্বর - ২৪ ডিসেম্বর, ২০২৬ (রবিবার থেকে বৃহস্পতিবার)</td>
+                <td>১০ দিন</td>
+              </tr>
+              <tr>
+                <td>১৬</td>
+                <td>প্রতিষ্ঠানের প্রধানের সংরক্ষিত ছুটি</td>
+                <td>মাদ্রাসা প্রধানের অনুমোদনক্রমে</td>
+                <td>০৩ দিন</td>
+              </tr>
+              <tr style="background: #eef7f5; font-weight: 700; color: #084c45;">
+                <td colspan="3" style="text-align: right;">সর্বমোট ছুটি:</td>
+                <td>৭০ দিন</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- PDF Download Block (Updated Path: assets/docs/Holiday.pdf) -->
+        <div class="pdf-download-box">
+          <div class="pdf-info">
+            <h5>সরকারি গ্যাজেট / প্রজ্ঞাপন কপির ফাইল (PDF)</h5>
+            <p>শিক্ষা মন্ত্রণালয় ও মাদ্রাসা শিক্ষা অধিদপ্তর কর্তৃক জারিকৃত মূল ছুটির তালিকা ও শিক্ষাপঞ্জি।</p>
+          </div>
+          <div class="pdf-btn-group">
+            <a href="assets/docs/Holiday.pdf" target="_blank" rel="noopener" class="btn-pdf-outline">📄 অনলাইনে দেখুন</a>
+            <a href="assets/docs/Holiday.pdf" download="Holiday.pdf" class="btn-pdf">⬇️ পিডিএফ ডাউনলোড</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="shell footer-grid">
+      <div>
+        <h3>চান্দেরচর দারুল ইসলাম আলিম মাদ্রাসা</h3>
+        <p>দ্বীনি ইলম ও নৈতিক মূল্যবোধের সমন্বয়ে আলোকিত ভবিষ্যৎ গড়ায় ১৯৮৭ সাল থেকে নিবেদিত।</p>
+        <p style="margin-top: 8px;"><strong>EIIN:</strong> ১০৫৭৮২ | <strong>কোড:</strong> ১৬৭৮৯</p>
+      </div>
+      <div>
+        <h3>ঠিকানা ও অবস্থান</h3>
+        <p>গ্রাম: চান্দেরচর<br>উপজেলা: হোমনা, জেলা: কুমিল্লা<br>বাংলাদেশ</p>
+      </div>
+      <div>
+        <h3>যোগাযোগ ও হটলাইন</h3>
+        <p>মোবাইল: ০১৮XX-XXXXXX<br>ইমেইল: cdimadrasah@gmail.com</p>
+      </div>
+    </div>
+    <div class="shell copyright">© ২০২৬ চান্দেরচর দারুল ইসলাম আলিম মাদ্রাসা, হোমনা, কুমিল্লা। সর্বস্বত্ব সংরক্ষিত।</div>
+  </footer>
+
+  <!-- এক্সটার্নাল জাভাস্ক্রিপ্ট ফাইল -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
