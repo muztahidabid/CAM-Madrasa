@@ -230,6 +230,7 @@ nav {
 .nav-list>li>a {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
   height: 100%;
   padding: 0 11px;
@@ -237,7 +238,7 @@ nav {
   font-weight: 700;
   font-size: .88rem;
   line-height: 1;
-  border-bottom: 2px solid transparent;
+  border-bottom: 3px solid transparent;
   transition: background .2s, border-color .2s;
 }
 
@@ -248,7 +249,9 @@ nav {
 .nav-item-content {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
+  line-height: 1;
 }
 
 .nav-list>li:hover>a,
@@ -256,10 +259,13 @@ nav {
 .nav-list>li>.dropdown-toggle.active {
   color: #fff;
   background: rgba(255, 255, 255, .12);
-  border-bottom: 3px solid var(--gold) !important;
+  border-bottom-color: var(--gold);
 }
 
 .caret {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-size: 0.7rem;
   opacity: 0.85;
   line-height: 1;
@@ -268,6 +274,22 @@ nav {
 
 .has-dropdown:hover .caret {
   transform: rotate(180deg);
+}
+
+@media (min-width: 769px) {
+
+  .nav-list>li>a {
+    padding: 6px 11px 0;
+  }
+
+  .nav-inner>.action.primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1 !important;
+    padding-top: 9px !important;
+    padding-bottom: 5px !important;
+  }
 }
 
 /* ড্রপডাউন মেনু স্টাইল */
@@ -1339,7 +1361,8 @@ footer p {
 /* রেসপনসিভ মিডিয়া কোয়েরি */
 @media (max-width: 930px) {
   .nav-list>li>a {
-    padding: 0 9px;
+    padding-left: 9px;
+    padding-right: 9px;
     font-size: .82rem;
   }
 
@@ -1771,9 +1794,14 @@ footer p {
     background: linear-gradient(90deg, rgba(5, 61, 56, 0.96) 0%, rgba(5, 61, 56, 0.88) 42%, rgba(5, 61, 56, 0.55) 65%, rgba(5, 61, 56, 0.15) 85%, transparent 100%);
   }
 
+  .hero-kicker {
+    font-size: clamp(0.62rem, 2.7vw, 0.82rem);
+    white-space: nowrap;
+  }
+
   .hero h1,
   .hero h2 {
-    font-size: clamp(1.1rem, 4.6vw, 1.35rem);
+    font-size: clamp(0.86rem, 4.2vw, 1.32rem) !important;
     line-height: 1.25;
     margin-bottom: 4px;
   }
@@ -1789,6 +1817,7 @@ footer p {
   .hero h1 .gold-highlight,
   .hero h2 .gold-highlight {
     display: block;
+    font-size: clamp(1.12rem, 5.4vw, 1.75rem) !important;
     margin-top: 0 !important;
     padding-top: 0 !important;
     margin-bottom: 0;
@@ -2040,6 +2069,7 @@ footer p {
    Hero Button Compact Responsive Size (Mobile Only)
    ========================================================================== */
 @media (max-width: 768px) {
+
   .hero-content h1,
   .hero-content h2,
   .hero h1,
@@ -2094,5 +2124,13 @@ footer p {
     height: 12px !important;
     font-size: 0.72rem !important;
     flex-shrink: 0 !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-subtitle,
+  .hero p.hero-subtitle,
+  .hero .hero-subtitle {
+    max-width: 64% !important;
   }
 }
